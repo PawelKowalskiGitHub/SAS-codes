@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_compare_tables_macro",
+  "source_file": "find_the_common_and_separate_parts_of_the_compared_tables.sas",
+  "source_blob_sha": "d92c81acfeaa2a0abb980978b2b549b41ff2483d",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "The author's %find_common_and_separate_part macro (4GL/MERGE version) compares two tables by key and flags each row as coming from the master table, the sample table, or both. The source file defines the macro and calls it against work.master/work.sample but ships no such datasets, so this bundle adds a small 4-row master / 3-row sample mock dataset (added at the top; the macro definition and call are otherwise byte-identical to the source) to exercise it. Only the macro's first (4GL) implementation is included; the file also defines a second, later %find_common_and_separate_part (PROC SQL / DICTIONARY.COLUMNS version) that redefines the same macro name -- since SAS macros are last-definition-wins and the file calls the macro again after the second %mend, testing that path meaningfully needs a second bundle with the SQL dictionary-driven variant, which is out of scope for this bundle."
+}

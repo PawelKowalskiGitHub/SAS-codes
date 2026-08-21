@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macrolist_from_column",
+  "source_file": "create_macrolist.sas",
+  "source_blob_sha": "d1a2798bfced3cc99f58aec5da1e678a14b9b5c6",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "Two of the author's three documented techniques for building a space-separated macrolist from a column (PROC SQL SELECT INTO, and a DATA step + CALL SYMPUTX accumulator) run unmodified against the author's own inline sample dataset and agree on the result. The third technique in the source file (a resolve()/&&& indirect-reference accumulator) triggered a Jenner macro-resolution bug during self-check and was left out of this bundle; filed separately as a regression test (see run log)."
+}

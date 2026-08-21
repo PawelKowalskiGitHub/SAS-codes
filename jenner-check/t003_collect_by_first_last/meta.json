@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_collect_by_first_last",
+  "source_file": "collecting_multiple_values_of_one_column_into_one_row_by_first_last_grouping.sas",
+  "source_blob_sha": "24e0118153b2d132473783bda3de666ab2af41b9",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "PROC SORT + retain/first.-last. grouping technique that collapses SYS_ID values sharing the same colA-colD group into one comma-joined row. Ran unmodified against the author's own inline datalines (added a trailing PROC PRINT to surface the collapsed rows in the run output)."
+}

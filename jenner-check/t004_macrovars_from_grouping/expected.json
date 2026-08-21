@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T05:05:00Z",
+  "_captured_run_id": "r_b597b3adf86d47aabb588285ffa51258",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dictionary_table (18 rows, 3 columns).",
+    "SYMBOLGEN:  Macro variable LIB1 resolves to LIB1",
+    "SYMBOLGEN:  Macro variable TAB1COL1 resolves to COL1",
+    "CONFIRM LIB1=LIB1 TAB1=TAB1 TAB1COL1=COL1 TABn=8"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

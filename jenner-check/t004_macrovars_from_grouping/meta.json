@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macrovars_from_grouping",
+  "source_file": "create_macrovariables_with_grouping.sas",
+  "source_blob_sha": "48118a0ea7ecd03b7e01ad536f33ac92ddee5153",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "The author's %create_macrovariables macro: a PROC SORT + retain + first./last. by-group DATA step that builds a hierarchy of global macro variables (per-library, per-table, per-column) via CALL SYMPUTX. Ran unmodified against the author's own inline sample dataset; added one trailing %put line that directly references four of the generated macro variables to confirm the by-group logic produced the right values (LIB1=LIB1, TAB1=TAB1, TAB1COL1=COL1, TABn=8)."
+}

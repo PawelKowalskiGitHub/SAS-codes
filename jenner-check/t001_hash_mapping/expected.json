@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T04:53:23Z",
+  "_captured_run_id": "r_64fa6a550ec640dd91acdfeb96789272",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote master (5 rows, 2 columns).",
+    "NOTE: Wrote map_table (5 rows, 3 columns).",
+    "NOTE: Read 5 rows from WORK.MASTER.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

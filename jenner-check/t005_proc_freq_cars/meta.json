@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_freq_cars",
+  "source_file": "descriptive_statistics_procedures.sas",
+  "source_blob_sha": "216865f039e0c974e6da11c4362e4703e28ea7a1",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "PROC CONTENTS + three PROC FREQ variants (1-way, 2-way, and NLEVELS/LIST) against sashelp.cars, exactly as the author wrote it. Ran unmodified. The source file's fourth PROC FREQ (an ODS freqplot) and the PROC SUMMARY/MEANS/UNIVARIATE/TABULATE/REPORT sections referenced in the file's header comment were not reached in this file's actual code (the file as committed stops after the three PROC FREQ calls) -- this bundle mirrors exactly what the file contains."
+}

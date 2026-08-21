@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T05:08:00Z",
+  "_captured_run_id": "r_2d2f858ba4b549e8aafe66eceee2fa10",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.CARS (100 rows, 15 columns).",
+    "NOTE: PROC CONTENTS completed: 100 observations, 15 variables",
+    "NOTE: Option TITLE changed to Number of car models per brand."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

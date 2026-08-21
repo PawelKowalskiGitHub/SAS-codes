@@ -1,0 +1,11 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref ./employees.csv (/tmp/work/r_66f40ea0ba824df7b20ffea55d4b0b67/employees.csv)
+NOTE: DATA _null_ completed. Output written to fileref ./employees.csv (/tmp/work/r_66f40ea0ba824df7b20ffea55d4b0b67/employees.csv)
+NOTE: PROC IMPORT datafile=./employees.csv out=employees_imported
+
+NOTE: Imported 5 rows from ./employees.csv.
+NOTE: PROC PRINT data=employees_imported
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

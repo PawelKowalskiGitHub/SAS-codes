@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-21T05:15:00Z",
+  "_captured_run_id": "r_66f40ea0ba824df7b20ffea55d4b0b67",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Imported 5 rows from ./employees.csv.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

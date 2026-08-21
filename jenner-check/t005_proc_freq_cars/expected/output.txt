@@ -1,0 +1,108 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: CARS
+Observations:  100
+Variables:     15
+
+Variables (in creation order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----------------------------------
+  1  Make         Char      9          Manufacturer
+  2  Model        Char     11          Model name
+  3  Type         Char      8          Vehicle type
+  4  Origin       Char      8          Region of origin
+  5  DriveTrain   Char      8          Drive train type
+  6  MSRP          Num      8          Manufacturer suggested retail price
+  7  Invoice       Num      8          Invoice price
+  8  EngineSize    Num      8          Engine size (liters)
+  9  Cylinders     Num      8          Number of cylinders
+ 10  Horsepower    Num      8          Maximum horsepower
+ 11  MPG_City      Num      8          City miles per gallon
+ 12  MPG_Highway   Num      8          Highway miles per gallon
+ 13  Weight        Num      8          Weight in pounds
+ 14  Wheelbase     Num      8          Wheelbase in inches
+ 15  Length        Num      8          Length in inches
+
+-------------------------------------------------------------------------------
+
+                                             Number of car models per brand
+
+                                                   The FREQ Procedure
+
+Manufacturer    Frequency
+--------------------------
+Acura                  18
+Audi                   17
+BMW                    17
+Buick                  18
+Cadillac               19
+Chevrolet              11
+                                        Number of car models per brand and type
+
+                                                   The FREQ Procedure
+
+Table of Vehicle type by Manufacturer
+
+Frequency
+
+Vehicle type |     Acura |      Audi |       BMW |     Buick |  Cadillac | Chevrolet |      Total
+-------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+SUV          |         2 |         2 |         2 |         2 |         3 |         1 |         12
+-------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Sedan        |        12 |        12 |        12 |        12 |        12 |         6 |         66
+-------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Sports       |         3 |         2 |         2 |         2 |         2 |         1 |         12
+-------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Truck        |         0 |         0 |         0 |         0 |         0 |         2 |          2
+-------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Wagon        |         1 |         1 |         1 |         2 |         2 |         1 |          8
+-------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total        |        18 |        17 |        17 |        18 |        19 |        11 |        100
+
+                                        Number of car models per brand and type
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Vehicle type                  5
+Manufacturer                  6
+
+
+Table of Vehicle type by Manufacturer
+
+Vehicle type    Manufacturer    Frequency    Percent
+--------------------------------------------
+SUV             Acura                   2      2.00
+SUV             Audi                    2      2.00
+SUV             BMW                     2      2.00
+SUV             Buick                   2      2.00
+SUV             Cadillac                3      3.00
+SUV             Chevrolet               1      1.00
+Sedan           Acura                  12     12.00
+Sedan           Audi                   12     12.00
+Sedan           BMW                    12     12.00
+Sedan           Buick                  12     12.00
+Sedan           Cadillac               12     12.00
+Sedan           Chevrolet               6      6.00
+Sports          Acura                   3      3.00
+Sports          Audi                    2      2.00
+Sports          BMW                     2      2.00
+Sports          Buick                   2      2.00
+Sports          Cadillac                2      2.00
+Sports          Chevrolet               1      1.00
+Truck           Chevrolet               2      2.00
+Wagon           Acura                   1      1.00
+Wagon           Audi                    1      1.00
+Wagon           BMW                     1      1.00
+Wagon           Buick                   2      2.00
+Wagon           Cadillac                2      2.00
+Wagon           Chevrolet               1      1.00
+
+Total Frequency = 100
+

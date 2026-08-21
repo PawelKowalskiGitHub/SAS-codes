@@ -1,0 +1,8 @@
+
+  Obs  ID        STATE
+    1   1  California
+    2   2  Mississippi
+    3   3  Ohio
+    4   4  Texas
+    5   5  Florida
+
