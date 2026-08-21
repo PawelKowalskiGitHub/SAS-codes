@@ -1,0 +1,8 @@
+
+  Obs  id   name         dept  salary
+    1   1  Alice  Sales         52000
+    2   2  Bob    Engineering   71000
+    3   3  Carol  Engineering   68000
+    4   4  Dave   Marketing     49000
+    5   5  Eve    Sales         55000
+

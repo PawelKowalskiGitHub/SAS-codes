@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T04:58:00Z",
+  "_captured_run_id": "r_ffe6c8646d0e463ab574465baceb7bb9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dictionary_table (5 rows, 3 columns).",
+    "NOTE: Macro variable MLIST = row11 row21 row31 row41 row51",
+    "MACROLIST: row11 row21 row31 row41 row51"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

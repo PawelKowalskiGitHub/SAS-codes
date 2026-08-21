@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hash_mapping",
+  "source_file": "mapping_with_hash.sas",
+  "source_blob_sha": "ab20a64258c697a50ca86cc46a018510b789a7ef",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "Hash-object based variable mapping: replaces state abbreviations in a master table with full state names looked up from a small hash-backed reference table. Ran unmodified against the author's own inline datalines; added a trailing PROC PRINT so the mapped result is visible in the run output (the original ends silently after the DATA step)."
+}

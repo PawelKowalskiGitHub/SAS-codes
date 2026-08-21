@@ -1,0 +1,8 @@
+
+  Obs         comparison   name  val1  val2
+    1  master and sample  alice    10   100
+    2  master and sample  bob      20   200
+    3  master             carol    30     .
+    4  master             dave     40     .
+    5  master             eve       .   500
+

@@ -1,0 +1,64 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA dictionary_table
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote dictionary_table (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MLOGIC(CREATE_MACROVARIABLES):  Beginning execution.
+MLOGIC(CREATE_MACROVARIABLES):  Parameter TABLENAME has value dictionary_table
+MLOGIC(CREATE_MACROVARIABLES):  Parameter SORT_VARIABLES has value LIBRARY TABLE VARIABLE
+SYMBOLGEN:  Macro variable TABLENAME resolves to dictionary_table
+SYMBOLGEN:  Macro variable SORT_VARIABLES resolves to LIBRARY TABLE VARIABLE
+SYMBOLGEN:  Macro variable TABLENAME resolves to dictionary_table
+SYMBOLGEN:  Macro variable SORT_VARIABLES resolves to LIBRARY TABLE VARIABLE
+MPRINT(CREATE_MACROVARIABLES):   proc sort data=dictionary_table;
+MPRINT(CREATE_MACROVARIABLES):   by LIBRARY TABLE VARIABLE;
+MPRINT(CREATE_MACROVARIABLES):   run;
+MPRINT(CREATE_MACROVARIABLES):   data _null_;
+MPRINT(CREATE_MACROVARIABLES):   retain LIBn 0;
+MPRINT(CREATE_MACROVARIABLES):   retain TABn 0;
+MPRINT(CREATE_MACROVARIABLES):   retain COLn 0;
+MPRINT(CREATE_MACROVARIABLES):   set dictionary_table end=last;
+MPRINT(CREATE_MACROVARIABLES):   id = _N_;
+MPRINT(CREATE_MACROVARIABLES):   by LIBRARY TABLE VARIABLE;
+MPRINT(CREATE_MACROVARIABLES):   if first.library then do;
+MPRINT(CREATE_MACROVARIABLES):   libn + 1;
+MPRINT(CREATE_MACROVARIABLES):   end;
+MPRINT(CREATE_MACROVARIABLES):   if first.table then do;
+MPRINT(CREATE_MACROVARIABLES):   tabn + 1;
+MPRINT(CREATE_MACROVARIABLES):   COLn = 0;
+MPRINT(CREATE_MACROVARIABLES):   end;
+MPRINT(CREATE_MACROVARIABLES):   if first.variable then do;
+MPRINT(CREATE_MACROVARIABLES):   COLn + 1;
+MPRINT(CREATE_MACROVARIABLES):   call symputx(compress("LIB"||put(libn,3.)),LIBRARY,'G');
+MPRINT(CREATE_MACROVARIABLES):   call symputx(compress("TAB"||put(tabn,3.)),TABLE,'G');
+MPRINT(CREATE_MACROVARIABLES):   call symputx(compress("TAB"||put(tabn,3.)||"COL"||put(COLn,3.)),VARIABLE,'G');
+MPRINT(CREATE_MACROVARIABLES):   call symputx(compress("TAB"||put(tabn,3.)||"COLn"),COLn,'G');
+MPRINT(CREATE_MACROVARIABLES):   end;
+MPRINT(CREATE_MACROVARIABLES):   if last then do;
+MPRINT(CREATE_MACROVARIABLES):   call symputx("TABn",tabn,'G');
+MPRINT(CREATE_MACROVARIABLES):   end;
+MPRINT(CREATE_MACROVARIABLES):   run;
+CREATE_MACROVARIABLES SORT_VARIABLES LIBRARY TABLE VARIABLE
+CREATE_MACROVARIABLES TABLENAME dictionary_table
+NOTE: PROC SORT data=dictionary_table
+
+NOTE: Read 18 rows from dictionary_table.
+NOTE: Wrote dictionary_table (18 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 18 rows from dictionary_table.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+SYMBOLGEN:  Macro variable LIB1 resolves to LIB1
+SYMBOLGEN:  Macro variable TAB1 resolves to TAB1
+SYMBOLGEN:  Macro variable TAB1COL1 resolves to COL1
+SYMBOLGEN:  Macro variable TABN resolves to 8
+CONFIRM LIB1=LIB1 TAB1=TAB1 TAB1COL1=COL1 TABn=8

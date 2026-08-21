@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_import_csv_macro",
+  "source_file": "import_data_csv_xlsx.sas",
+  "source_blob_sha": "83f5b59fe5d8eddb4bac978175781f5014ee634d",
+  "source_commit": "6375ca7649b796065b070d683926f6e18192be82",
+  "notes": "The author's %import macro (multi-file CSV/XLSX PROC IMPORT wrapper) called with real arguments instead of the source file's empty example call. Since the macro reads from a real path, this bundle first writes a small 5-row CSV via a DATA step FILE/PUT (the source file has no shipped sample file), then calls %import(path=., filename=employees, extension=csv, output=employees_imported, getnames=yes) exactly as the macro is defined, and PROC PRINTs the imported result."
+}
